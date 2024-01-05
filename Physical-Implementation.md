@@ -16,6 +16,12 @@
 
 ![photo_2022-08-11_12-54-51](https://user-images.githubusercontent.com/105382574/184084135-9aa5f0b3-9888-4c1d-90f9-cce08f667745.jpg)
 
+![image](https://github.com/PralhadYadawad/The-Agricultural-Bot/assets/105188846/48dd6ff4-4de0-43c3-8e42-e5901d1e799b)
+
+![image](https://github.com/PralhadYadawad/The-Agricultural-Bot/assets/105188846/f13dd861-ab83-4f49-b0f8-78c6374482a3)
+
+
+
 
 
 
